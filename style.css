@@ -1,0 +1,149 @@
+/* Configurações Gerais */
+:root {
+    --verde-escuro: #1b4332;
+    --verde-principal: #2d6a4f;
+    --verde-claro: #d8f3dc;
+    --texto-escuro: #212529;
+    --fundo-claro: #f8f9fa;
+    --branco: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: var(--texto-escuro);
+    background-color: var(--fundo-claro);
+}
+
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Cabeçalho */
+header {
+    background: linear-gradient(135deg, var(--verde-escuro), var(--verde-principal));
+    color: var(--branco);
+    text-align: center;
+    padding: 60px 0;
+    margin-bottom: 30px;
+    border-bottom: 5px solid #52b788;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* Cartões de Conteúdo (Cards) */
+.card {
+    background: var(--branco);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+    margin-bottom: 25px;
+    border-left: 5px solid var(--verde-principal);
+}
+
+.card h2 {
+    color: var(--verde-escuro);
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+.card p {
+    margin-bottom: 15px;
+}
+
+.card p:last-child {
+    margin-bottom: 0;
+}
+
+/* Grid de Ações */
+.grid-acoes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+    .grid-acoes {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.acao-item {
+    background-color: var(--fundo-claro);
+    padding: 20px;
+    border-radius: 6px;
+    border-top: 3px solid #74c69d;
+}
+
+.acao-item h3 {
+    color: var(--verde-principal);
+    margin-bottom: 10px;
+}
+
+/* Botão e Interatividade */
+.text-center {
+    text-align: center;
+}
+
+.interacao {
+    margin: 40px 0;
+}
+
+button {
+    background-color: var(--verde-principal);
+    color: var(--branco);
+    border: none;
+    padding: 12px 24px;
+    font-size: 1rem;
+    font-weight: bold;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    box-shadow: 0 4px 15px rgba(45, 106, 79, 0.2);
+}
+
+button:hover {
+    background-color: var(--verde-escuro);
+}
+
+#mensagemSucesso {
+    margin-top: 20px;
+    font-weight: bold;
+    color: var(--verde-escuro);
+    padding: 10px;
+    background-color: var(--verde-claro);
+    display: inline-block;
+    border-radius: 5px;
+}
+
+.hidden {
+    display: none !important;
+}
+
+/* Rodapé */
+footer {
+    background-color: var(--verde-escuro);
+    color: var(--branco);
+    text-align: center;
+    padding: 20px 0;
+    margin-top: 40px;
+    font-size: 0.9rem;
+}
